@@ -1,7 +1,10 @@
 The best source for general and user ODP information is at https://www.opendataplane.org/, this wiki will focus on Developer related issues.
 
 =Documentation
-https://docs.opendataplane.org/snapshots/odp-publish/generic/dox_html/master/latest/linux-generic-doxygen-html/index.html[API DOC]
+
+https://docs.opendataplane.org/snapshots/odp-publish/generic/dox_html/master/latest/linux-generic-doxygen-html/index.html[ODP API DOC]
+
+https://docs.opendataplane.org/snapshots/odp-publish/generic/dox_html/master/latest/linux-generic-helper-doxygen-html/index.html[Helper API]
 
 https://github.com/Linaro/odp/blob/master/doc/users-guide/users-guide.adoc[User Guide]
 
