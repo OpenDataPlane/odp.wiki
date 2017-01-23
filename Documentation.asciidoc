@@ -1,9 +1,12 @@
 * https://docs.opendataplane.org/snapshots/odp-publish/generic/dox_html/master/latest/linux-generic-doxygen-html/index.html[ODP API]
 * https://docs.opendataplane.org/snapshots/odp-publish/generic/dox_html/master/latest/linux-generic-helper-doxygen-html/index.html[Helper API]
 * https://github.com/Linaro/odp/blob/master/doc/users-guide/users-guide.adoc[User Guide]
+* https://github.com/Linaro/odp/blob/master/doc/implementers-guide/implementers-guide.adoc[Implimenters]
+
 * https://github.com/Linaro/odp/blob/master/doc/process-guide/release-guide.adoc[Release Guide]
 * https://github.com/Linaro/odp/blob/master/doc/process-guide/faq.adoc[FAQ]
 * https://github.com/Linaro/odp/blob/master/doc/process-guide/bylaws-guide.adoc[Bylaws]
+
 * https://github.com/Linaro/odp/blob/master/CONTRIBUTING[CONTRIBUTING]
 * https://github.com/Linaro/odp/blob/master/DEPENDENCIES[DEPENDANCIES]
 * https://github.com/Linaro/odp/blob/master/CHANGELOG[CHANGELOG]
