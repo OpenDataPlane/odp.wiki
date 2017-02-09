@@ -1,6 +1,6 @@
 image::https://travis-ci.org/Linaro/odp.svg?branch=master[CI master branch]
 
-image::https://codecov.io/gh/Linaro/odp/branch/master/graph/badge.svg[Codecov]
+Codecov https://codecov.io/gh/Linaro/odp[site] image::https://codecov.io/gh/Linaro/odp/branch/master/graph/badge.svg[Codecov]
 
 The best source for general and user ODP information is at https://www.opendataplane.org/, this wiki will focus on Developer related issues.
 
