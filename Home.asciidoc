@@ -4,6 +4,7 @@ The best source for general and user ODP information is at https://www.opendatap
 This repository contains the odp-linux implimentation of the ODP API, it's focus is to provide a clear reference implementation of the ODP API rather than an optimal implimentation on a given platform. Other implementations can be found at https://www.opendataplane.org/downloads/[odp implimentation downloads]
 
 == Travis CI
+Details on regression, go to https://travis-ci.org/Linaro/odp[site]
 
 image::https://travis-ci.org/Linaro/odp.svg?branch=master[CI master branch]
 
