@@ -25,11 +25,15 @@ git remote add upstream https://github.com/linaro/odp.git
 You can add other remotes as needed if you want to work with forks owned by other team members. The name of the remote is of your choosing.
 
 After you do this: git remote -all shows:
+
 `origin: https://github.com/<yourgithubname>odp.git (fetch)`
 `origin: https://github.com/<yourgithubname>odp.git (push)`
 `upstream: https://github.com/linaro/odp.git (fetch)`
 `upstream: https://github.com/linaro/odp.git (push)`
-Updating your fork
+
+# Updating your fork
+git pull upstream master
+git rebase
 
 # Creating a new branch for development and Pushing commits to your fork
 It's recommended to have separate branch for each developed feature. Then create pull request for that branch. Like branch master_bug_123 --> Linaro/odp.git/master, other work can be in separate pull request and in separate branch like master_feature_a --> Linaro/odp.git/master
