@@ -27,8 +27,11 @@ You can add other remotes as needed if you want to work with forks owned by othe
 After you do this: git remote -all shows:
 
 `origin: https://github.com/<yourgithubname>odp.git (fetch)`
+
 `origin: https://github.com/<yourgithubname>odp.git (push)`
+
 `upstream: https://github.com/linaro/odp.git (fetch)`
+
 `upstream: https://github.com/linaro/odp.git (push)`
 
 # Updating your fork
