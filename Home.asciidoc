@@ -18,6 +18,7 @@ To run docker locally it's needed:
 . install Docker (apt-get install docker.io)
 . cd to odp source directory
 . copy paste run command from Travis run, for example:
+
  docker run  -i -t -v `pwd`:/odp -e CC=clang opendataplane/travis-odp-lng-ubuntu_16.04 /odp/scripts/ci/build_x86_64.sh
 
 Where:
