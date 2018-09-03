@@ -26,6 +26,8 @@ Where:
 * -i - means interactive. (For debug you can specify /bin/bash and run /odp/scripts/ci/build_x86_64.sh manually inside container. On exit from container all containers data will be lost.)
 * -t, --tty  Allocate a pseudo-TTY to make output visible on stdout,stderr.
 * -v `pwd`:/odp - means pass current host directory to container. (Directory is rw shared between host and container.)
+* -e CC=clang - pass environment variable inside container
+* opendataplane/travis-odp-lng-ubuntu_16.04 - container name on hub.docker.com
 * /odp/scripts/ci/build_x86_64.sh - the latest parameter is command to run after container started.
 
 To run Travis on custom images you need:
