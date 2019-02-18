@@ -1,7 +1,7 @@
 == Introduction
 The best source for general ODP information is https://opendataplane.org/[opendataplane.org], this wiki focusses on development related subjects.
 
-This repository contains the odp-linux implementation of the ODP API, it's focus is to provide a clear reference implementation of the ODP API rather than an optimal implimentation on a given platform. Other implementations can be found at https://www.opendataplane.org/downloads/[odp implimentation downloads]
+This repository contains the odp-linux implementation of the ODP API, it's focus is to provide a clear reference implementation of the ODP API rather than an optimal implementation on a given platform. Other implementations can be found at https://www.opendataplane.org/downloads/[odp implementation downloads]
 
 == Travis CI
 
@@ -11,7 +11,7 @@ Travis CI uses docker containers to reach following requirements:
 . Be able to locally reproduce any CI run task.
 
 To build container Docker images and upload them to cloud we use following project:  https://github.com/Linaro/odp-docker-images
-Distrobutive environment described in Dockerfile file. There is very simple .travis.yml file to build image and upload it to hub.docker.com. By default it uses "opendataplane" hub.docker.com group.
+Distribution environment is described in Dockerfile file. There is very simple .travis.yml file to build image and upload it to hub.docker.com. By default it uses "opendataplane" hub.docker.com group.
 
 To run docker locally it's needed:
 
@@ -47,7 +47,7 @@ Details on regression, go to https://travis-ci.org/Linaro/odp[site]
 image::https://travis-ci.org/Linaro/odp.svg?branch=master[CI master branch]
 
 == Codecov
-Detailed anaysis, go to https://codecov.io/gh/Linaro/odp[site]
+Detailed analysis, go to https://codecov.io/gh/Linaro/odp[site]
 
 image::https://codecov.io/gh/Linaro/odp/branch/master/graph/badge.svg[Codecov]
 
