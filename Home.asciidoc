@@ -41,11 +41,11 @@ Note: Docker downloads and prepares images on the first run. Like git you need t
 
 Details on regression, go to https://travis-ci.org/Linaro/odp[site]
 
-image::https://travis-ci.org/Linaro/odp.svg?branch=master[CI master branch]
+image::https://travis-ci.org/OpenDataPlane/odp.svg?branch=master[CI master branch]
 
 == Codecov
 Detailed analysis, go to https://codecov.io/gh/Linaro/odp[site]
 
-image::https://codecov.io/gh/Linaro/odp/branch/master/graph/badge.svg[Codecov]
+image::https://codecov.io/gh/OpenDataPlane/odp/branch/master/graph/badge.svg[Codecov]
 
 
