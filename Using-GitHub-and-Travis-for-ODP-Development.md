@@ -33,8 +33,10 @@ After you do this: 'git remote -v' shows:
 `upstream: https://github.com/OpenDataPlane/odp.git (push)`
 
 # Updating your fork
+```
 git pull upstream master
 git rebase
+```
 
 # Creating a new branch for development and Pushing commits to your fork
 It's recommended to have separate branch for each developed feature. Then create pull request for that branch. Like branch master_bug_123 --> OpenDataPlane/odp.git/master, other work can be in separate pull request and in separate branch like master_feature_a --> OpenDataPlane/odp.git/master
