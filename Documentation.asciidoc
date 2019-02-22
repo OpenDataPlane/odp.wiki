@@ -14,5 +14,5 @@
 
 = Source code notes from the repo
 * https://github.com/OpenDataPlane/odp/blob/master/CONTRIBUTING[CONTRIBUTING]
-* https://github.com/OpenDataPlane/odp/blob/master/DEPENDENCIES[DEPENDANCIES]
+* https://github.com/OpenDataPlane/odp/blob/master/DEPENDENCIES[DEPENDENCIES]
 * https://github.com/OpenDataPlane/odp/blob/master/CHANGELOG[CHANGELOG]
