@@ -10,7 +10,7 @@ Travis CI uses Docker containers to fill the following requirements:
 . Not relay on distro package hosting.
 . Be able to locally reproduce any CI run task.
 
-To build Docker images and upload them to cloud we use following project:  https://github.com/Linaro/odp-docker-images
+To build Docker images and upload them to cloud we use following project:  https://github.com/OpenDataPlane/odp-docker-images
 Distribution environment is described in Dockerfile. There is a very simple .travis.yml file to build image.
 
 To run Docker locally:
@@ -33,18 +33,18 @@ Where:
 To run Travis on custom images you need:
 
 . Create account on hub.docker.com
-. Fork https://github.com/Linaro/odp-docker-images project to your local name space.
+. Fork https://github.com/OpenDataPlane/odp-docker-images project to your local name space.
 . Build and upload custom images under your Docker name space
 . In you ODP project, in Travis web interface settings specify DOCKER_NAMESPACE pointing to your account on hub.docker.com.
 
 Note: Docker downloads and prepares images on the first run. Like git you need to do periodic 'docker pull' images in case new images were updated on cloud server. 
 
-Details on regression, go to https://travis-ci.org/Linaro/odp[site]
+Details on regression, go to https://travis-ci.org/OpenDataPlane/odp[site]
 
 image::https://travis-ci.org/OpenDataPlane/odp.svg?branch=master[CI master branch]
 
 == Codecov
-Detailed analysis, go to https://codecov.io/gh/Linaro/odp[site]
+Detailed analysis, go to https://codecov.io/gh/OpenDataPlane/odp[site]
 
 image::https://codecov.io/gh/OpenDataPlane/odp/branch/master/graph/badge.svg[Codecov]
 
