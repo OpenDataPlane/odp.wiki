@@ -5,7 +5,7 @@
 
 = Guides
 * https://github.com/OpenDataPlane/odp/blob/master/doc/users-guide/users-guide.adoc[User Guide]
-* https://github.com/OpenDataPlane/odp/blob/master/doc/implementers-guide/implementers-guide.adoc[Implimenters]
+* https://github.com/OpenDataPlane/odp/blob/master/doc/implementers-guide/implementers-guide.adoc[Implementer Guide]
 
 = Process
 * https://github.com/OpenDataPlane/odp/blob/master/doc/process-guide/release-guide.adoc[Release Guide]
