@@ -1,6 +1,6 @@
 = APIs
 
-* https://docs.opendataplane.org/snapshots/odp-publish/generic/dox_html/master/latest/linux-generic-doxygen-html/index.html[ODP API]
+* https://opendataplane.github.io/odp/[ODP API]
 * https://docs.opendataplane.org/snapshots/odp-publish/generic/dox_html/master/latest/linux-generic-helper-doxygen-html/index.html[Helper API]
 
 = Guides
