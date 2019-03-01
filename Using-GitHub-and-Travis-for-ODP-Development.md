@@ -21,10 +21,12 @@ git clone https://github.com/<yourgithubname>/odp myodp.git
 cd myodp.git
 ```
 2. Create a remote to track the main ODP repo:
+```
 git remote add upstream https://github.com/OpenDataPlane/odp.git
+```
 You can add other remotes as needed if you want to work with forks owned by other team members. The name of the remote is of your choosing.
 
-After you do this: 'git remote -v' shows:
+After you do this: `git remote -v` shows:
 
 `origin: https://github.com/<yourgithubname>odp.git (fetch)`
 
