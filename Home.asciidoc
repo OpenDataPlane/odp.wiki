@@ -39,7 +39,7 @@ To run Travis on custom images you need:
 Note: Docker downloads and prepares images on the first run. Like git you need to do periodic 'docker pull' images in case new images were updated on cloud server. 
 
 
-= Testing Status
+= CI Status
 
 == Travis
 Details on regression, go to https://travis-ci.org/OpenDataPlane/odp[site].
