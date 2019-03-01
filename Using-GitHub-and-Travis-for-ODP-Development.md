@@ -16,8 +16,9 @@ At this point, whenever you push to your fork, Travis will run regressions on it
 
 # Creating a working clone
 1. From your Linux development system create a clone of your fork of ODP
-```git clone https://github.com/<yourgithubname>/odp myodp.git
-cd mygit.git
+```
+git clone https://github.com/<yourgithubname>/odp myodp.git
+cd myodp.git
 ```
 2. Create a remote to track the main ODP repo:
 git remote add upstream https://github.com/OpenDataPlane/odp.git
