@@ -8,11 +8,11 @@
 * https://opendataplane.github.io/odp/implementers-guide/[Implementer Guide]
 
 = Process
-* https://github.com/OpenDataPlane/odp/blob/master/doc/process-guide/release-guide.adoc[Release Guide]
-* https://github.com/OpenDataPlane/odp/blob/master/doc/process-guide/faq.adoc[FAQ]
-* https://github.com/OpenDataPlane/odp/blob/master/doc/process-guide/bylaws-guide.adoc[Bylaws]
+* https://opendataplane.github.io/odp/process-guide/release-guide.html[Release Guide]
+* https://opendataplane.github.io/odp/process-guide/faq.html[FAQ]
+* https://opendataplane.github.io/odp/process-guide/bylaws-guide.html[Bylaws]
 
 = Source code notes from the repo
-* https://github.com/OpenDataPlane/odp/blob/master/CONTRIBUTING[CONTRIBUTING]
+* https://opendataplane.github.io/odp/process-guide/CONTRIBUTING[CONTRIBUTING]
 * https://github.com/OpenDataPlane/odp/blob/master/DEPENDENCIES[DEPENDENCIES]
-* https://github.com/OpenDataPlane/odp/blob/master/CHANGELOG[CHANGELOG]
+* https://opendataplane.github.io/odp/process-guide/CHANGELOG[CHANGELOG]
