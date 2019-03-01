@@ -10,7 +10,6 @@
 = Process
 * https://opendataplane.github.io/odp/process-guide/release-guide.html[Release Guide]
 * https://opendataplane.github.io/odp/process-guide/faq.html[FAQ]
-* https://opendataplane.github.io/odp/process-guide/bylaws-guide.html[Bylaws]
 
 = Source code notes from the repo
 * https://opendataplane.github.io/odp/process-guide/CONTRIBUTING[CONTRIBUTING]
