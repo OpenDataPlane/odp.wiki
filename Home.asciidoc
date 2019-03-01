@@ -38,12 +38,20 @@ To run Travis on custom images you need:
 
 Note: Docker downloads and prepares images on the first run. Like git you need to do periodic 'docker pull' images in case new images were updated on cloud server. 
 
+
+= Testing Status
+
 == Travis
-Details on regression, go to https://travis-ci.org/OpenDataPlane/odp[site]
+Details on regression, go to https://travis-ci.org/OpenDataPlane/odp[site].
 
 image::https://travis-ci.org/OpenDataPlane/odp.svg?branch=master[CI master branch]
 
+== Shippable
+Details on regression, go to https://app.shippable.com/github/OpenDataPlane/odp/dashboard/history[site].
+
+image::https://app.shippable.com/github/OpenDataPlane/odp/dashboard/history[CI master branch]
+
 == Codecov
-Detailed analysis, go to https://codecov.io/gh/OpenDataPlane/odp[site]
+Detailed analysis, go to https://codecov.io/gh/OpenDataPlane/odp[site].
 
 image::https://codecov.io/gh/OpenDataPlane/odp/branch/master/graph/badge.svg[Codecov]
