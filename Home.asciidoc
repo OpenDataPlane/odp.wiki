@@ -10,13 +10,13 @@ Travis CI uses Docker containers to fill the following requirements:
 . Not relay on distro package hosting.
 . Be able to locally reproduce any CI run task.
 
-To build and upload Docker images we use https://github.com/OpenDataPlane/odp-docker-images[odp-docker-images] repository. The distribution environments are described in the Dockerfiles. There is also a very simple .travis.yml file to build images.
+To build and upload Docker images we use https://github.com/OpenDataPlane/odp-docker-images[odp-docker-images] repository. The distribution environments are described in the Dockerfiles. There is also a very simple `.travis.yml` file to build images.
 
 To run Docker locally:
 
 . install Docker (apt-get install docker.io)
-. cd to odp source directory
-. copy paste run command from a Travis run, for example:
+. cd to ODP source directory
+. copy and paste a run command from a Travis run, for example:
 
  docker run  -i -t -v `pwd`:/odp -e CC=clang opendataplane/travis-odp-lng-ubuntu_16.04 /odp/scripts/ci/build_x86_64.sh
 
