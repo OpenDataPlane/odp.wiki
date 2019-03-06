@@ -1,7 +1,7 @@
 == Introduction
 The best source for general ODP information is https://opendataplane.org/[opendataplane.org], this wiki focuses on development related subjects.
 
-This repository contains the odp-linux implementation of the ODP API. It's focus is to provide a clear reference implementation of the ODP API rather than a performance optimal implementation on a given platform. Other implementations can be found at https://opendataplane.org/index.php/service/download/[ODP implementation downloads].
+This repository contains the odp-linux implementation of the ODP API. It's focus is to provide a clear reference implementation of the ODP API rather than a performance optimal implementation on a given platform. Other implementations can be found at https://opendataplane.org/index.php/service/download/[Platform specific implementations].
 
 == Travis CI
 
