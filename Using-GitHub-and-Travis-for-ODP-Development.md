@@ -11,6 +11,7 @@
 # Travis Setup (only need to do this once)
 1. Login to travis (https://travis-ci.org) using your GitHub userid/password. Or gmail login if you use gmail to login to github.
 2. From your profile page (https://travis-ci.org/profile/<your github name> flip the switch activating Travis for your ODP fork.
+3. From the same page select ODP settings and uncheck "Enable build config validation" under Beta Features.
 
 At this point, whenever you push to your fork, Travis will run regressions on it and give you a report of any problems with your patches.
 
