@@ -31,10 +31,10 @@ Where:
 
 To run CI on custom images you need:
 
-. Create account on hub.docker.com
+. Enable GitHub Container Registry for you account (https://docs.github.com/en/free-pro-team@latest/packages/getting-started-with-github-container-registry/enabling-improved-container-support#enabling-github-container-registry-for-your-personal-account[link])
 . Fork https://github.com/OpenDataPlane/odp-docker-images project to your local name space.
-. Build and upload custom images under your Docker name space
-. In you ODP project, in Travis web interface settings specify DOCKER_NAMESPACE pointing to your account on hub.docker.com.
+. Build and deploy custom images under your GitHub name space
+. In your ODP project, edit the GitHub Actions workflow environment variable CONTAINER_NAMESPACE to point to your account in GitHub.
 
 Note: Docker downloads and prepares images on the first run. Like git you need to do periodic 'docker pull' images in case new images were updated on cloud server. 
 
