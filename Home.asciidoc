@@ -41,6 +41,10 @@ Note: Docker downloads and prepares images on the first run. Like git you need t
 
 = CI Status
 
+== GitHub Actions
+image::https://github.com/OpenDataPlane/odp/workflows/CI/badge.svg[CI master branch]
+Details on regression, go to https://github.com/OpenDataPlane/odp/actions?query=workflow%3ACI[site].
+
 == Travis
 Details on regression, go to https://travis-ci.org/OpenDataPlane/odp[site].
 
