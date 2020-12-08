@@ -3,9 +3,9 @@ The best source for general ODP information is https://opendataplane.org/[openda
 
 This repository contains the odp-linux implementation of the ODP API. It's focus is to provide a clear reference implementation of the ODP API rather than a performance optimal implementation on a given platform. Other implementations can be found at https://opendataplane.org/index.php/service/download/[Platform specific implementations].
 
-== Travis CI
+== GitHub Actions CI
 
-Travis CI uses Docker containers to fill the following requirements:
+GitHub Actions CI uses Docker containers to fill the following requirements:
 
 . Not relay on distro package hosting.
 . Be able to locally reproduce any CI run task.
@@ -16,7 +16,7 @@ To run Docker locally:
 
 . install Docker (apt-get install docker.io)
 . cd to ODP source directory
-. copy and paste a run command from a Travis run, for example:
+. copy and paste a run command from a GitHub Actions run, for example:
 
  docker run  -i -t -v `pwd`:/odp --shm-size 8g -e CC=clang opendataplane/travis-odp-ubuntu_18.04-x86_64 /odp/scripts/ci/build_x86_64.sh
 
@@ -29,7 +29,7 @@ Where:
 * opendataplane/travis-odp-ubuntu_18.04-x86_64 - container name on hub.docker.com to run
 * /odp/scripts/ci/build_x86_64.sh - the latest parameter is command to run after container started.
 
-To run Travis on custom images you need:
+To run CI on custom images you need:
 
 . Create account on hub.docker.com
 . Fork https://github.com/OpenDataPlane/odp-docker-images project to your local name space.
@@ -44,11 +44,6 @@ Note: Docker downloads and prepares images on the first run. Like git you need t
 == GitHub Actions
 image::https://github.com/OpenDataPlane/odp/workflows/CI/badge.svg[CI master branch]
 Details on regression, go to https://github.com/OpenDataPlane/odp/actions?query=workflow%3ACI[site].
-
-== Travis
-Details on regression, go to https://travis-ci.org/OpenDataPlane/odp[site].
-
-image::https://travis-ci.org/OpenDataPlane/odp.svg?branch=master[CI master branch]
 
 == Shippable
 Details on regression, go to https://app.shippable.com/github/OpenDataPlane/odp/dashboard/history[site].
