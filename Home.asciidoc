@@ -10,7 +10,7 @@ GitHub Actions CI uses Docker containers to fill the following requirements:
 . Not relay on distro package hosting.
 . Be able to locally reproduce any CI run task.
 
-To build and upload Docker images we use https://github.com/OpenDataPlane/odp-docker-images[odp-docker-images] repository. The distribution environments are described in the Dockerfiles. There is also a very simple `.travis.yml` file to build images.
+To build and upload Docker images we use https://github.com/OpenDataPlane/odp-docker-images[odp-docker-images] repository. The distribution environments are described in the Dockerfiles. There is also a GitHub Actions workflow, which automatically builds and deploys the images.
 
 To run Docker locally:
 
@@ -18,7 +18,7 @@ To run Docker locally:
 . cd to ODP source directory
 . copy and paste a run command from a GitHub Actions run, for example:
 
- docker run  -i -t -v `pwd`:/odp --shm-size 8g -e CC=clang opendataplane/travis-odp-ubuntu_18.04-x86_64 /odp/scripts/ci/build_x86_64.sh
+ docker run  -i -t -v `pwd`:/odp --shm-size 8g -e CC=clang ghcr.io/opendataplane/odp-docker-images/odp-ci-ubuntu_18.04-x86_64 /odp/scripts/ci/build_x86_64.sh
 
 Where:
 
@@ -26,7 +26,7 @@ Where:
 * -t, --tty  Allocate a pseudo-TTY to make output visible on stdout,stderr.
 * -v `pwd`:/odp - means pass current host directory to container. (Directory is rw shared between host and container.)
 * -e CC=clang - pass environment variable inside container
-* opendataplane/travis-odp-ubuntu_18.04-x86_64 - container name on hub.docker.com to run
+* opendataplane/odp-docker-images/odp-ci-ubuntu_18.04-x86_64 - container name in GitHub Container Registry
 * /odp/scripts/ci/build_x86_64.sh - the latest parameter is command to run after container started.
 
 To run CI on custom images you need:
