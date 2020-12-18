@@ -41,4 +41,4 @@ git rebase
 It's recommended to have separate branch for each developed feature. Then create pull request from that branch. E.g. branch master_bug_123 --> OpenDataPlane/odp.git/master, parallel work can be done in a separate branch like master_feature_a --> OpenDataPlane/odp.git/master
 
 # Creating a Pull Request
-There is no any difference between ODP and any other project hosted on GitHub. To create a PR you need to open your ODP clone web page and click button Create pull request. For more detail refer to github official documentation: [https://help.github.com/articles/about-pull-requests/](https://help.github.com/articles/about-pull-requests/)
+ODP project uses standard GitHub pull requests (PR). To create a PR you simply click **New pull request** button for your development branch. It is highly recommended that your branch passes all regression tests before submitting a PR. For more details refer to the GitHub official [documentation](https://help.github.com/articles/about-pull-requests/).
