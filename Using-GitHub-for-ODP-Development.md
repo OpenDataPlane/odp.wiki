@@ -7,7 +7,7 @@
 # Enable GitHub Actions (only need to do this once)
 1. Make sure GitHub Actions are enabled for your forked copy of ODP repository: Settings -> Actions -> Allow all actions
 
-After this, whenever you push to your fork, GitHub Actions will run regression tests on it and give you a report of any problems with your patches under Actions tab.
+After this, whenever you push to your fork, GitHub Actions will run regression tests on it and give you a report of any problems with your patches under the Actions tab.
 
 # Creating a working clone
 1. From your Linux development system create a clone of your fork of ODP
