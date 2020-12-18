@@ -1,7 +1,3 @@
-# Resources
-1. Main ODP Repo: https://github.com/OpenDataPlane/odp
-2. [Maxim's Intro Presentation from BUD17](https://docs.google.com/presentation/d/1tYvw4R0sAAZZJrgUHV_2TtNzKbrUNEWahyVSL6jD3iE/edit#slide=id.g1cbe415cb7_0_0)
-
 # GitHub Setup (only need to do this once)
 1. Create Github account (if needed)
 2. Login to your GitHub account.
