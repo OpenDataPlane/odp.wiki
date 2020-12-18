@@ -5,7 +5,7 @@
 4. Use the Fork Button to create a fork in your GitHub account
 
 # Enable GitHub Actions (only need to do this once)
-1. Login to travis (https://travis-ci.com) using your GitHub userid/password. Or gmail login if you use gmail to login to GitHub.
+1. Make sure GitHub Actions are enabled for your forked copy of ODP repository: Settings -> Actions -> Allow all actions
 
 At this point, whenever you push to your fork, GitHub Actions will run regressions on it and give you a report of any problems with your patches.
 
