@@ -38,7 +38,7 @@ git rebase
 ```
 
 # Creating a new branch for development and Pushing commits to your fork
-It's recommended to have separate branch for each developed feature. Then create pull request from that branch. E.g. branch master_bug_123 --> OpenDataPlane/odp.git/master, parallel work can be done in a separate pull request and in separate branch like master_feature_a --> OpenDataPlane/odp.git/master
+It's recommended to have separate branch for each developed feature. Then create pull request from that branch. E.g. branch master_bug_123 --> OpenDataPlane/odp.git/master, parallel work can be done in a separate branch like master_feature_a --> OpenDataPlane/odp.git/master
 
 # Creating a Pull Request
 There is no any difference between ODP and any other project hosted on GitHub. To create a PR you need to open your ODP clone web page and click button Create pull request. For more detail refer to github official documentation: [https://help.github.com/articles/about-pull-requests/](https://help.github.com/articles/about-pull-requests/)
