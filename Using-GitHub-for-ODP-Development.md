@@ -4,11 +4,10 @@
 3. Go to the ODP Git Repo: https://github.com/OpenDataPlane/odp
 4. Use the Fork Button to create a fork in your GitHub account
 
-# Travis Setup (only need to do this once)
-1. Login to travis (https://travis-ci.com) using your GitHub userid/password. Or gmail login if you use gmail to login to github.
-2. From your profile page (https://travis-ci.com/profile/<your github name> flip the switch activating Travis for your ODP fork.
+# Enable GitHub Actions (only need to do this once)
+1. Login to travis (https://travis-ci.com) using your GitHub userid/password. Or gmail login if you use gmail to login to GitHub.
 
-At this point, whenever you push to your fork, Travis will run regressions on it and give you a report of any problems with your patches.
+At this point, whenever you push to your fork, GitHub Actions will run regressions on it and give you a report of any problems with your patches.
 
 # Creating a working clone
 1. From your Linux development system create a clone of your fork of ODP
@@ -39,7 +38,7 @@ git rebase
 ```
 
 # Creating a new branch for development and Pushing commits to your fork
-It's recommended to have separate branch for each developed feature. Then create pull request for that branch. Like branch master_bug_123 --> OpenDataPlane/odp.git/master, other work can be in separate pull request and in separate branch like master_feature_a --> OpenDataPlane/odp.git/master
+It's recommended to have separate branch for each developed feature. Then create pull request from that branch. E.g. branch master_bug_123 --> OpenDataPlane/odp.git/master, parallel work can be done in a separate pull request and in separate branch like master_feature_a --> OpenDataPlane/odp.git/master
 
 # Creating a Pull Request
-There is no any difference between ODP and any other project hosted on github. To create it you need to open your ODP clone web page and click button Create pull request. For more detail refer to github official documentation: [https://help.github.com/articles/about-pull-requests/](https://help.github.com/articles/about-pull-requests/)
+There is no any difference between ODP and any other project hosted on GitHub. To create a PR you need to open your ODP clone web page and click button Create pull request. For more detail refer to github official documentation: [https://help.github.com/articles/about-pull-requests/](https://help.github.com/articles/about-pull-requests/)
