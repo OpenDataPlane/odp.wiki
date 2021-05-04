@@ -43,11 +43,6 @@ To run CI on custom images you need:
 image::https://github.com/OpenDataPlane/odp/workflows/CI/badge.svg[CI master branch]
 Details on regression, go to https://github.com/OpenDataPlane/odp/actions?query=workflow%3ACI[site].
 
-== Shippable
-Details on regression, go to https://app.shippable.com/github/OpenDataPlane/odp/dashboard/history[site].
-
-image::https://api.shippable.com/projects/590b41c2cd25170600393660/badge?branch=master[CI master branch]
-
 == Codecov
 Detailed analysis, go to https://codecov.io/gh/OpenDataPlane/odp[site].
 
