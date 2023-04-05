@@ -40,10 +40,16 @@ To run CI on custom images you need:
 = CI Status
 
 == GitHub Actions
-image::https://github.com/OpenDataPlane/odp/workflows/CI/badge.svg[CI master branch]
 Details on regression, go to https://github.com/OpenDataPlane/odp/actions?query=workflow%3ACI[site].
+
+image::https://github.com/OpenDataPlane/odp/workflows/CI/badge.svg[CI master branch]
 
 == Codecov
 Detailed analysis, go to https://codecov.io/gh/OpenDataPlane/odp[site].
 
 image::https://codecov.io/gh/OpenDataPlane/odp/branch/master/graph/badge.svg[Codecov]
+
+== Coverity
+Detailed analysis, go to https://scan.coverity.com/projects/odp[site].
+
+image::https://scan.coverity.com/projects/2925/badge.svg[Codecov]
