@@ -42,7 +42,7 @@ To run CI on custom images you need:
 == GitHub Actions
 Details on regression, go to https://github.com/OpenDataPlane/odp/actions?query=workflow%3ACI[site].
 
-image::https://github.com/OpenDataPlane/odp/workflows/CI/badge.svg[CI master branch]
+image::https://github.com/OpenDataPlane/odp/actions/workflows/ci-pipeline.yml/badge.svg[CI master branch]
 
 == Codecov
 Detailed analysis, go to https://codecov.io/gh/OpenDataPlane/odp[site].
