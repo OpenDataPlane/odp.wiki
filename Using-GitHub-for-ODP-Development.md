@@ -5,7 +5,7 @@
 4. Use the Fork Button to create a fork in your GitHub account
 
 # Enable GitHub Actions (only need to do this once)
-1. Make sure GitHub Actions are enabled for your forked copy of ODP repository: Settings -> Actions -> Allow all actions
+1. Make sure GitHub Actions are enabled for your forked copy of ODP repository: Settings -> Actions -> Allow all actions and reusable workflows
 
 After this, whenever you push to your fork, GitHub Actions will run regression tests on it and give you a report of any problems with your patches under the Actions tab.
 
