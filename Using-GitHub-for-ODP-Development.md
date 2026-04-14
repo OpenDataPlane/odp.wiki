@@ -1,6 +1,6 @@
 # GitHub Setup (only need to do this once)
 1. Create Github account (if needed)
-2. Login to your GitHub account.
+2. Login to your GitHub account
 3. Go to the ODP Git Repo: https://github.com/OpenDataPlane/odp
 4. Use the Fork Button to create a fork in your GitHub account
 
