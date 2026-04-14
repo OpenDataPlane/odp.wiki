@@ -4,10 +4,8 @@
 3. Go to the ODP Git Repo: https://github.com/OpenDataPlane/odp
 4. Use the Fork Button to create a fork in your GitHub account
 
-# Enable GitHub Actions (only need to do this once)
-1. Make sure GitHub Actions are enabled for your forked copy of ODP repository: Settings -> Actions -> General -> Allow all actions and reusable workflows
-
-After this, whenever you push to your fork, GitHub Actions will run regression tests on it and give you a report of any problems with your patches under the Actions tab.
+# Enabling GitHub Actions
+Go to Actions tab in your forked ODP repo and enable GitHub Actions. After this, whenever you push to your fork, GitHub Actions will run regression tests on it and give you a report of any problems with your patches under the Actions tab.
 
 # Creating a working clone
 1. From your Linux development system create a clone of your fork of ODP
